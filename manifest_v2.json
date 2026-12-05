@@ -1,0 +1,77 @@
+{
+  "item": {
+    "id": "com.fboy.bvn.wearables",
+    "restype": "quick_app",
+    "name": "死神VS火影",
+    "description": "《死神 VS 火影》小米手表·手环版，是经典动漫同人格斗游戏的腕上移植作品。游戏以单人对战和闯关挑战为核心，保留原作的像素美术、角色特色与招式反馈，让死神与火影中的熟悉角色在小屏幕上展开交锋。目前收录 34 位可选角色、6 张地图，并提供自由对战、街机闯关、无双任务和练习四种模式。你可以自由搭配角色、地图和援助，挑战不同对手，也可以在街机关卡中连续作战，或在无双任务中迎战多名敌人。战斗支持移动、跳跃、防御、普攻、技能、必杀、瞬移和援助，部分角色还能通过变身切换形态。进阶菜单可选择招式，设置中也可切换为点击轮换，方便在手表上操作。游戏提供入门、标准、极限三档难度，既适合熟悉角色和练习招式，也适合挑战高压攻防。针对 REDMI Watch 5/6、小米手环 10/11、小米手环 9 Pro/10 Pro 分别设计界面，红米手表采用竖屏布局，两组手环采用横屏布局，兼顾战场视野与触控空间。支持暂停、保存退出和进度恢复，碎片时间也能接着上次的战斗继续挑战。对战可离线进行，首次使用需完成激活。",
+    "preview": [
+      "media/2aaf4a72aa976b64097c0211963777e9.png",
+      "media/a139b732808ea2109ee2200c17e3f510.png",
+      "media/71aa535effe8d69d2a5879e6199860e8.png",
+      "media/4ac94ec164c57e7a50564124fa10c80f.jpg"
+    ],
+    "icon": "media/584015eb48d0e3363e3997baa2820f31.png",
+    "cover": "media/72898c24fbb8096ee083cf7f59730e14.webp",
+    "author": [
+      {
+        "name": "2011",
+        "bindABAccount": true
+      }
+    ]
+  },
+  "links": [
+    {
+      "title": "购买链接",
+      "url": "https://www.nsof.top/resource.php?id=184",
+      "icon": "link"
+    }
+  ],
+  "downloads": {
+    "xmrw5": {
+      "version": "0.2.9",
+      "file_name": "downloads/bvn-watch-0.2.9-fboy.rpk",
+      "versionCode": 11
+    },
+    "xmrw5xring": {
+      "version": "0.2.9",
+      "file_name": "downloads/bvn-watch-0.2.9-fboy.rpk",
+      "versionCode": 11
+    },
+    "xmrw6": {
+      "version": "0.2.9",
+      "file_name": "downloads/bvn-watch-0.2.9-fboy.rpk",
+      "versionCode": 11
+    },
+    "xmb10": {
+      "version": "0.2.9",
+      "file_name": "downloads/bvn-band-0.2.9-fboy.rpk",
+      "versionCode": 11
+    },
+    "xmb10nfc": {
+      "version": "0.2.9",
+      "file_name": "downloads/bvn-band-0.2.9-fboy.rpk",
+      "versionCode": 11
+    },
+    "xmb11": {
+      "version": "0.2.9",
+      "file_name": "downloads/bvn-band-0.2.9-fboy.rpk",
+      "versionCode": 11
+    },
+    "xmb11nfc": {
+      "version": "0.2.9",
+      "file_name": "downloads/bvn-band-0.2.9-fboy.rpk",
+      "versionCode": 11
+    },
+    "xmb9p": {
+      "version": "0.2.9",
+      "file_name": "downloads/bvn-pro-0.2.9-fboy.rpk",
+      "versionCode": 11
+    },
+    "xmb10p": {
+      "version": "0.2.9",
+      "file_name": "downloads/bvn-pro-0.2.9-fboy.rpk",
+      "versionCode": 11
+    }
+  },
+  "ext": {}
+}
